@@ -1,0 +1,15 @@
+{
+  "name": "p",
+  "version": "1.0.0",
+  "description": "Rest Api",
+  "license": "ISC",
+  "author": "Amit Gupta",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
